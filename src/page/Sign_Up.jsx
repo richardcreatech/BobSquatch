@@ -78,6 +78,7 @@ function Sign_Up() {
         });
 
         if (upsertError) throw upsertError;
+        console.log(avatarUrl);
       }
 
       alert("Sign up successful!");

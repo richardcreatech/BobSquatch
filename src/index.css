@@ -1,84 +1,82 @@
 @import "tailwindcss";
 
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: all 0.2s linear;
 }
 
-
-*::-webkit-scrollbar{display: none}
+*::-webkit-scrollbar {
+  display: none;
+}
 
 /* Styling for the Home Page */
 
-#home_header{
-   @apply flex items-center justify-between p-4  text-black;
+#home_header {
+  @apply flex items-center justify-between p-4  text-black;
 }
 
-#get_started{
-    @apply bg-black text-white px-4 py-2 rounded hover:bg-blue-600 transition duration-300;
+#get_started {
+  @apply bg-black text-white px-4 py-2 rounded hover:bg-blue-600 transition duration-300;
 }
 
-#home_main{
+#home_main {
   @apply flex justify-center items-center h-[calc(100vh-128px)] p-8;
-
 }
 
-#home_main #side_1 #buttons{
+#home_main #side_1 #buttons {
   @apply mt-6 flex gap-4;
   /* @apply flex-1 p-8; */
 }
 
-#home_main #side_1 #buttons button{
+#home_main #side_1 #buttons button {
   @apply bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600 transition duration-300;
-  
 }
 
-#home_main #side_1 #buttons button:nth-of-type(1){
-  @apply bg-green-500 text-black hover:bg-green-600 border-2 border-black ;
+#home_main #side_1 #buttons button:nth-of-type(1) {
+  @apply bg-green-500 text-black hover:bg-green-600 border-2 border-black;
 }
 
-#home_main #side_1 #buttons button:nth-of-type(2){
+#home_main #side_1 #buttons button:nth-of-type(2) {
   @apply bg-transparent text-black hover:bg-gray-200 border-2 border-black;
 }
 
-#home_main #side_1 h1{
-    @apply text-6xl font-bold mb-4;
+#home_main #side_1 h1 {
+  @apply text-6xl font-bold mb-4;
 }
 
-
-#home_main img{
-    @apply w-[500px] h-[500px] object-cover rounded-lg;
+#home_main img {
+  @apply w-[500px] h-[500px] object-cover rounded-lg;
 }
 
-#home_footer{
+#home_footer {
 }
 
-#home_footer{
-  @apply  text-black p-4 mt-8 flex  border-2 border-transparent w-[100%];
+#home_footer {
+  @apply text-black p-4 mt-8 flex  border-2 border-transparent w-[100%];
   bottom: 0;
-  position:  fixed;
+  position: fixed;
 }
 
-#home_footer #inner_footer{
+#home_footer #inner_footer {
   @apply flex w-[100%] shadow-lg p-2  justify-between border-8;
 }
 
-#home_footer #inner_footer span{
+#home_footer #inner_footer span {
   @apply flex-col text-center items-center gap-2 text-sm text-black;
 }
 
-
 /* Responsive Design for Mobile Devices */
 
-@media (max-width: 768px){
+@media (max-width: 768px) {
   /* Body Layout */
-  body{
+  body {
     @apply flex flex-col min-h-screen;
   }
 
   /* MAIN LAYOUT */
-  #home_main{
+  #home_main {
     flex-direction: column-reverse;
     height: auto;
     text-align: center;
@@ -86,133 +84,125 @@
   }
 
   /* TEXT SIDE */
-  #home_main #side_1 h1{
+  #home_main #side_1 h1 {
     font-size: 2rem; /* shrink big heading */
   }
 
   /* BUTTONS STACK */
-  #home_main #side_1 #buttons{
+  #home_main #side_1 #buttons {
     flex-direction: column;
     align-items: center;
   }
 
-  #home_main #side_1 #buttons button{
+  #home_main #side_1 #buttons button {
     width: 100%;
     max-width: 250px;
   }
 
   /* IMAGE SIDE */
-  #home_main #side_2{
+  #home_main #side_2 {
     margin-top: 20px;
   }
 
-  #home_main img{
+  #home_main img {
     width: 250p;
   }
 
   /* FOOTER FIX */
-  #home_footer{
+  #home_footer {
     position: static; /* remove fixed */
     display: none;
   }
 
-  #home_footer #inner_footer{
+  #home_footer #inner_footer {
     flex-direction: column;
     align-items: center;
     gap: 10px;
   }
-
 }
 
 /* Styling for the 404 Page */
-#four_0_four_main{
+#four_0_four_main {
   @apply flex flex-col items-center justify-center h-screen text-center p-4;
 }
 
-#four_0_four_main .logo{
+#four_0_four_main .logo {
   @apply w-120 mb-8;
 }
 
 /* Login Page Styling */
 
-#login_main{
+#login_main {
   @apply fixed top-0 left-0 w-full h-full flex items-center justify-center bg-gray-100;
   /* border: 2px solid black; */
 }
 
-#login_main form{
+#login_main form {
   @apply bg-white p-8 rounded shadow-md w-[90%]  h-[60%] max-w-md flex flex-col justify-center items-center gap-6;
 }
 
-#login_header{
+#login_header {
   @apply text-2xl font-bold mb-6 text-center flex flex-col items-center gap-4;
 }
 
-#login_box{
+#login_box {
   @apply flex flex-col gap-4 w-[90%] justify-center items-center;
 }
 
-#login_box input{
+#login_box input {
   @apply w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500;
 }
 
-#login_box button[type="submit"]{
+#login_box button[type="submit"] {
   @apply bg-black text-white px-4 py-2 rounded hover:bg-gray-800 transition duration-300 w-full;
 }
 
-#login_box a{
+#login_box a {
   @apply text-green-500 hover:underline text-sm;
 }
 
-#login_header img{
+#login_header img {
   @apply w-20 h-20 mb-4;
 }
 
-
 /* Sign Up Page Styling */
-#signup_main{
+#signup_main {
   @apply fixed top-0 left-0 w-[100%] h-[100%] flex bg-gray-100 justify-center items-center p-4;
 }
 
-#signup_main #login{
-  @apply text-green-500;  
+#signup_main #login {
+  @apply text-green-500;
 }
 
-#signup_main h2{
-@apply text-2xl font-bold  text-center flex flex-col items-center ;
-
-
+#signup_main h2 {
+  @apply text-2xl font-bold  text-center flex flex-col items-center;
 }
 
-
-#signup_main #inner_signup{
+#signup_main #inner_signup {
   @apply bg-white p-8 rounded shadow-md w-[90%] h-[80%]  flex  justify-center items-center gap-6;
 }
 
-#signup_main #inner_signup form{
-  @apply flex flex-col gap-4 w-[50%] ;
+#signup_main #inner_signup form {
+  @apply flex flex-col gap-4 w-[50%];
 }
 
-
-
-#signup_main #inner_signup form #signup_box{
-  @apply flex flex-col gap-4 ;
+#signup_main #inner_signup form #signup_box {
+  @apply flex flex-col gap-4;
 }
 
-#signup_main #inner_signup form #signup_box input{
+#signup_main #inner_signup form #signup_box input {
   @apply w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500;
 }
 
-#signup_main #inner_signup form #sign_up_button{
+#signup_main #inner_signup form #sign_up_button {
   @apply bg-black text-white px-4 py-2 rounded hover:bg-gray-800 transition duration-300 w-full;
 }
 
-#signup_main #inner_signup #mascot_poses{
+#signup_main #inner_signup #mascot_poses {
   @apply w-[50%] flex justify-center items-center border-2 h-[100%] rounded-lg;
 }
 
 @media (max-width: 768px) {
-
   #signup_main {
     @apply p-2 h-[100%];
   }
@@ -244,4 +234,473 @@
   #signup_main #inner_signup form #sign_up_button {
     @apply py-2;
   }
+}
+
+/* Profile Page */
+#profile_main,
+#posts_main,
+#hub_main {
+  @apply fixed top-0 left-0 w-full h-screen  text-white flex;
+  background: #0f172a;
+}
+
+#profile_main aside,
+#posts_main aside,
+#hub_main aside {
+  @apply w-[80px] bg-gray-950 flex flex-col items-center py-6 gap-6;
+}
+
+#profile_main aside ul,
+#posts_main aside ul,
+#hub_main aside ul {
+  @apply flex flex-col items-center gap-6 w-full;
+}
+
+#profile_main aside li,
+#posts_main aside li,
+#hub_main aside li {
+  @apply w-full flex justify-center;
+}
+
+#profile_main aside a,
+#posts_main aside a,
+#hub_main aside a {
+  @apply text-gray-400 hover:opacity-40 text-xl;
+}
+
+.camera_box {
+  background: #20c104;
+  width: 40%;
+  padding-inline: 1rem;
+  color: #fff;
+  border: solid white 0.25px;
+  outline: solidrgb(41, 25, 25) e 0.25px;
+  border-radius: 0.25rem;
+}
+
+#profile_main aside .camera_box a,
+#posts_main aside .camera_box a,
+#hub_main aside .camera_box a {
+  /* op */
+  @apply hover:opacity-100 text-xl;
+  color: #fff !important;
+}
+
+#profile_main #profile {
+  @apply flex-1 p-8 overflow-y-auto justify-center;
+}
+
+#profile_header {
+  @apply flex items-center gap-6 mb-8 justify-center;
+}
+
+#profile_avatar {
+  @apply w-20 h-20 rounded-full border-2 border-gray-700;
+}
+
+#profile_body h2 {
+  @apply text-2xl font-semibold mb-4;
+}
+
+#profile_body p {
+  @apply text-gray-400 mb-6;
+}
+
+#profile_cards {
+  @apply grid grid-cols-2 gap-6;
+}
+
+#profile_cards div {
+  @apply bg-gray-800 p-6 rounded-xl border border-gray-700;
+}
+
+#profile_cards h3 {
+  @apply font-semibold mb-2;
+}
+
+#profile_cards p {
+  @apply text-gray-400 text-sm;
+}
+
+@media (max-width: 768px) {
+  /* Main layout switches to vertical */
+  #profile_main,
+  #posts_main,
+  #hub_main {
+    @apply flex-col;
+  }
+
+  /* Sidebar becomes bottom nav */
+  #profile_main aside,
+  #posts_main aside,
+  #hub_main aside {
+    @apply fixed bottom-0 left-0 w-full h-[70px] flex-row justify-around  py-0 border-transparent;
+    z-index: 30;
+  }
+
+  #profile_main aside ul,
+  #posts_main aside ul,
+  #hub_main aside ul {
+    @apply flex-row;
+  }
+
+  #profile_main aside a,
+  #posts_main aside a,
+  #hub_main aside a {
+    @apply text-lg;
+  }
+
+  /* Profile content spacing */
+  #profile_main #profile {
+    @apply p-4; /* leave space for bottom nav */
+  }
+
+  /* Header stacks */
+  #profile_header {
+    @apply flex-col items-start gap-4;
+  }
+
+  #profile_avatar {
+    @apply w-16 h-16;
+  }
+
+  /* Cards become single column */
+  #profile_cards {
+    @apply grid-cols-1;
+  }
+}
+#profile_main aside,
+#posts_main aside,
+#hub_main aside {
+  @apply backdrop-blur-md bg-gray-800/80;
+}
+
+#posts_page,
+#hub_page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background: #0f172a; /* dark background */
+  min-height: 100vh;
+  overflow: scroll;
+  @apply w-full;
+}
+
+/* POST CARD */
+.post {
+  width: 100%;
+  max-width: 500px;
+  background: #1e293b;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.post:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.35);
+}
+
+/* HEADER */
+.post_header > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.post_header img {
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+}
+
+.post_header h3 {
+  font-size: 14px;
+  color: #f1f5f9;
+  margin: 0;
+}
+
+.post_header p {
+  font-size: 12px;
+  color: #94a3b8;
+  margin: 0;
+}
+
+/* IMAGE */
+.actual_post {
+  margin-top: 12px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.actual_post img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+
+/* FOOTER */
+.post_footer {
+  margin-top: 12px;
+}
+
+.post_caption {
+  font-size: 14px;
+  color: #e2e8f0;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+/* ICONS */
+.post_footer div {
+  display: flex;
+  gap: 16px;
+}
+
+.post_footer span {
+  cursor: pointer;
+  color: #94a3b8;
+  transition:
+    color 0.2s ease,
+    transform 0.1s ease;
+}
+
+.post_footer span:hover {
+  color: #38bdf8;
+  transform: scale(1.1);
+}
+
+/* Hub Styles */
+#hub_page {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  /* border: solid white; */
+  height: 100%;
+  justify-content: start;
+  align-items: start;
+}
+
+#curr_hub {
+  width: 65%;
+  height: 90%;
+  padding: 20px;
+  border-radius: 20px;
+
+  background: #111; /* deep background */
+  display: flex;
+}
+
+#hub_window {
+  width: 100%;
+  height: 100%;
+
+  background: #1a1a1a;
+  border-radius: 16px;
+
+  padding: 20px;
+
+  overflow-y: auto;
+
+  /* subtle depth */
+  box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.5);
+  color: #e5e5e5;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+@media (min-width: 1000px) {
+  #hub_room {
+    /* border: solid; */
+    width: 35%;
+    height: 95%;
+    display: grid;
+    grid-template-columns: repeat(2, 2fr);
+    gap: 12px;
+    overflow-y: scroll;
+    padding: 10px;
+  }
+}
+
+.hub {
+  background: #1f1f1f;
+  border-radius: 16px; /* overflow: hidden; */
+  position: relative;
+  transition: 0.2s ease;
+}
+.hub_cover {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.4);
+  opacity: 0;
+  transition: 0.25s ease;
+}
+.hub:hover .hub_cover {
+  opacity: 1;
+}
+.hub:hover {
+  transform: translateY(-4px);
+}
+.hub_cover button {
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  padding: 10px;
+  border-radius: 50%;
+  color: white;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+}
+
+@media (max-width: 768px) {
+  /* MAIN WRAPPER */
+  #hub_page {
+    flex-direction: column;
+    height: 100dvh; /* better than 100vh on mobile */
+    padding: 10px;
+    gap: 15px;
+    overflow: hidden;
+  }
+
+  /* MAIN HUB AREA */
+  #curr_hub {
+    width: 100%;
+    height: 55%;
+    border-radius: 16px;
+  }
+
+  /* HUB ROOM → HORIZONTAL SCROLL */
+  #hub_room {
+    width: 100%;
+    height: 45%;
+
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    padding: 10px;
+
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch; /* smoother iOS scroll */
+  }
+
+  /* EACH HUB CARD */
+  .hub {
+    min-width: 140px;
+    height: 140px;
+    border: solid;
+    flex-shrink: 0;
+    position: relative;
+
+    border-radius: 16px;
+  }
+
+  /* HIDE SCROLLBAR (optional but cleaner UI) */
+  #hub_room::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+
+
+#camera_page {
+  width: 100vw;
+  height: 100vh;
+  padding: 2%;
+  background: #0f0f0f;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+#camera_window {
+  width: 90%;
+  height: 90%;
+
+  border-radius: 20px;
+  overflow: hidden;
+
+  background: #000;
+
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+#camera_video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#capture_btn {
+  width: 60px;
+  height: 50px;
+
+  border-radius: 12px;
+  
+  /* background: #; */
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  box-shadow: 0 10px 25px #000;
+  
+  transition: 0.2s ease;
+}
+
+#capture_btn,#pick_file {
+  width: 60px;
+  height: 50px;
+
+  border-radius: 12px;
+  
+  /* background: #; */
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  box-shadow: 0 10px 25px #000;
+  
+  transition: 0.2s ease;
+}
+
+#capture_btn {
+  background: #ffffff0b;
+  border: solid 0.25px #ffffff2d;
+}
+
+#capture_btn:hover {
+  box-shadow: 0 10px 25px #20c104;
+  transform: translateY(-2px);
+}
+
+#capture_btn:active {
+  transform: scale(0.97);
+}
+
+#back_btn {
+  color: rgba(255, 255, 255, 0.308);
+  width: 10%;
+  display: flex;
+  align-items: start;
+  justify-content: start;
 }
